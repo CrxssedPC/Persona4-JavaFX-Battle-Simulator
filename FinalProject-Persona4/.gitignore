@@ -1,0 +1,11 @@
+# Copyrighted Persona 4 assets
+src/gifs/
+src/music/
+
+# Java compiled files
+bin/
+*.class
+
+# Operating system files
+.DS_Store
+Thumbs.db
